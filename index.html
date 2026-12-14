@@ -1,155 +1,373 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <script src="https://kit.fontawesome.com/1e8b3ef898.js" crossorigin="anonymous"></script>    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
-    <link rel="stylesheet" href="style.css">
+
     <title>Abdullah Al Shadi</title>
-    <link rel="icon" href="images\DP.jpeg" type="image/x-icon" />
+
+    <!-- Icons -->
+    <script src="https://kit.fontawesome.com/1e8b3ef898.js"
+        crossorigin="anonymous"></script>
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+        rel="stylesheet">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Favicon -->
+    <link rel="icon" href="images/DP.jpeg" type="image/jpeg">
 </head>
 
 <body>
 
-    <nav>
-        <div class="logo">
-            <a href="index.html"></a>
-        </div>
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <!-- Navigation Bar -->
+    <nav class="main-nav">
 
+        <!-- Current Page Name -->
+        <div class="page-name">Home</div>
+
+        <!-- Hamburger Menu -->
         <div class="topnav" id="myTopnav">
-            <a class="active"  href="index.html">|Home|</a>
-            <a href="Edu.html"> |Education| </a>
-            <a href="Publication.html"> |Publications| </a>
-            <a href="projects.html"> |Projects| </a>
-            <a href="Certification.html"> |Certification| </a>
-            <a href="Ex.html"> |Experiences| </a>
-            <a href="Art.html"> |Art| </a>
-            <a href="javascript:void(0);" class="icon" onclick="myFunction()">
-            <i class="fa fa-bars"></i>
-          </a>
+
+            <button class="icon"
+                type="button"
+                aria-label="Toggle navigation menu"
+                aria-expanded="false"
+                aria-controls="menuLinks"
+                onclick="myFunction()">
+
+                <i class="fas fa-bars"></i>
+            </button>
+
+            <!-- Dropdown Links -->
+            <div class="menu-links" id="menuLinks">
+                <a href="index.html">Home</a>
+                <a href="Edu.html">Education</a>
+                <a href="Publication.html">Publications</a>
+                <a href="projects.html">Projects</a>
+                <a href="Certification.html">Certification</a>
+                <a href="Ex.html">Experiences</a>
+                <a href="Art.html">Art</a>
+            </div>
+
         </div>
-          <script>
-          function myFunction() {
-            var x = document.getElementById("myTopnav");
-            if (x.className === "topnav") {
-              x.className += " responsive";
-            } else {
-              x.className = "topnav";
-            }
-          }
-          </script>
+
     </nav>
 
+    <!-- Navigation Script -->
+    <script>
+        function myFunction() {
+            const menu = document.getElementById("myTopnav");
+            const button = menu.querySelector(".icon");
+
+            menu.classList.toggle("responsive");
+
+            const isExpanded = menu.classList.contains("responsive");
+            button.setAttribute("aria-expanded", isExpanded);
+        }
+    </script>
 
 
-    <div class="main">
-        <img src="images\cover photo.jpg">
-        <div class="info">
-            <h1>Abdullah Al Shadi<br><p style="font-size: 0.5cm;">MSc Student in Electrical Engineering <i>(Electronics Design and Technology)</i></p></h1>
-            <p>Welcome! I am an Electrical and Electronic Engineering graduate from <b>Khulna University of Engineering & Technology (KUET), Bangladesh,</b> currently pursuing my Master's degree in Electrical Engineering (Electronics Design and Technology) at the <b>University of Siegen, Germany.</b> <br><br>My academic journey has introduced me to semiconductor device physics, AlGaN/GaN HEMTs, and novel perovskite materials. These experiences have shaped my curiosity about how materials and semiconductor technologies translate into practical electronic devices. <br><br>Having worked in product development at <b>Super Star Group (SSG),</b> I gained practical experience in circuit design, PCB development, and product validation. I particularly enjoy the process of designing, understanding, and improving electronic systems.<br><br>Currently, my interests are centred on <b>analog and digital electronics, integrated circuit design, semiconductor devices, and nanotechnology.</b> I am eager to deepen my design skills and explore how advances in these fields can shape the next generation of electronic technologies.
+    <!-- Main Introduction -->
+    <main>
+
+        <section class="main">
+
+            <img src="images/cover photo.jpg"
+                alt="Abdullah Al Shadi">
+
+            <div class="info">
+
+                <h1>Abdullah Al Shadi</h1>
+
+                <h2 style="font-size: 0.5cm;">
+                    MSc Student in Electrical Engineering
+                    <i>(Electronics Design and Technology)</i>
+                </h2>
+
+                <p>
+                    Welcome! I am an Electrical and Electronic Engineering
+                    graduate from
+                    <b>Khulna University of Engineering & Technology (KUET),
+                    Bangladesh,</b>
+                    currently pursuing my Master's degree in Electrical
+                    Engineering (Electronics Design and Technology) at the
+                    <b>University of Siegen, Germany.</b>
+
+                    <br><br>
+
+                    My academic journey has introduced me to semiconductor
+                    device physics, AlGaN/GaN HEMTs, and novel perovskite
+                    materials. These experiences have shaped my curiosity
+                    about how materials and semiconductor technologies
+                    translate into practical electronic devices.
+
+                    <br><br>
+
+                    Having worked in product development at
+                    <b>Super Star Group (SSG),</b>
+                    I gained practical experience in circuit design,
+                    PCB development, and product validation. I particularly
+                    enjoy the process of designing, understanding, and
+                    improving electronic systems.
+
+                    <br><br>
+
+                    Currently, my interests are centred on
+                    <b>analog and digital electronics, integrated circuit
+                    design, semiconductor devices, and nanotechnology.</b>
+                    I am eager to deepen my design skills and explore how
+                    advances in these fields can shape the next generation
+                    of electronic technologies.
+                </p>
+
+                <!-- CV Download -->
+                <a href="CV/CV_Abdullah Al Shadi.pdf" download>
+                    <button type="button">Download CV</button>
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- Featured Publications Heading -->
+        <section class="separator">
+
+            <p style="font-size: 1cm;">
+                <b>Featured Publications</b>
             </p>
-            
-            <a href="CV\CV_Abdullah Al Shadi.pdf" download><pdf src="CV\CV_Abdullah Al Shadi.pdf"><button>Download CV</button></a>
-        </div>
-    </div>
-<!-- 
-    <div class="recent">
-        <div class="header">
-            <h4>Recent Posts</h4>
-            <a href="Publication.html">View all</a>
-        </div>
-        <div class="posts">
-            <div class="post-item">
-                <h3>Making a layout system from scratch</h3>
-                <div class="info">
-                    <h5>12 Jan 2024</h5>
-                    <h5>|</h5>
-                    <h5>Design, Layout</h5>
+
+            <a href="Publication.html">
+                <p align="right">View all</p>
+            </a>
+
+        </section>
+
+
+        <!-- Featured Publications -->
+        <section class="featured">
+
+
+            <!-- Publication 1 -->
+            <article class="item">
+
+                <img
+                    src="Publications/cover image/1-s2.0-S1387700324015971-ga1_lrg.jpg"
+                    alt="Sr3BF3 photovoltaic compounds publication">
+
+                <div class="details">
+
+                    <h3>
+                        A comprehensive analysis of structural, electronic,
+                        optical, mechanical, thermodynamic and thermoelectric
+                        properties of direct band gap Sr3BF3 (B = As, Sb)
+                        photovoltaic compounds: DFT-GGA and mBJ approach.
+                    </h3>
+
+                    <p>
+                        Muneef Hasan, Adil Hossain, Heider A. Abdulhussein,
+                        Abdullah Al Shadi, Bijoy Sorker, Ahmed Adnan
+                        Al-Khafagi, Redi Kristian Pingak, Diana Dahliah,
+                        Mohammed S. Abu-Jafar, Asif Hosen.
+                    </p>
+
+                    <p>
+                        <i>Inorganic Chemistry Communications, January 2025</i>
+                    </p>
+
+                    <a href="Publications/Cite/S1387700324015971.bib"
+                        target="_blank" rel="noopener noreferrer">
+                        <button type="button">BIB</button>
+                    </a>
+
+                    <a href="https://doi.org/10.1016/j.inoche.2024.113607"
+                        target="_blank" rel="noopener noreferrer">
+                        <button type="button">HTML</button>
+                    </a>
+
+                    <a href="Publications/Sr3BF3 (B = As, Sb) photovoltaic compounds DFT-GGA and mBJ approach.pdf"
+                        target="_blank" rel="noopener noreferrer">
+                        <button type="button">PDF</button>
+                    </a>
+
                 </div>
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eveniet pariatur porro quaerat provident
-                    corporis facere ex voluptatibus laudantium voluptates quos.</p>
-            </div>
-            <div class="post-item">
-                <h3>Making a design system from scratch</h3>
-                <div class="info">
-                    <h5>5 Jan 2024</h5>
-                    <h5>|</h5>
-                    <h5>Design, UI, UX</h5>
+
+            </article>
+
+
+            <!-- Publication 2 -->
+            <article class="item">
+
+                <img
+                    src="Publications/cover image/GaN HEMT.png"
+                    alt="AlGaN/GaN HEMT research">
+
+                <div class="details">
+
+                    <h3>
+                        Investigation of the impacts of different parameters
+                        of Buffer Carbon Trapping in AlGaN/GaN HEMTs
+                    </h3>
+
+                    <p>
+                        Abdullah Al Shadi, Md. Nur Kutubul Alam,
+                        Bijoy Sorker.
+                    </p>
+
+                    <p>
+                        <i>
+                            2025 International Conference on Electrical,
+                            Computer and Communication Engineering (ECCE),
+                            13–15 February 2025
+                        </i>
+                    </p>
+
+                    <a href="Publications/Cite/IEEE Xplore Citation BibTeX Download 2025.6.25.18.8.bib"
+                        target="_blank" rel="noopener noreferrer">
+                        <button type="button">BIB</button>
+                    </a>
+
+                    <a href="https://doi.org/10.1109/ECCE64574.2025.11013945"
+                        target="_blank" rel="noopener noreferrer">
+                        <button type="button">HTML</button>
+                    </a>
+
+                    <a href="Publications/65.pdf"
+                        target="_blank" rel="noopener noreferrer">
+                        <button type="button">PDF</button>
+                    </a>
+
                 </div>
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eveniet pariatur porro quaerat provident
-                    corporis facere ex voluptatibus laudantium voluptates quos.</p>
-            </div>
-        </div>
-    </div> -->
 
-    <div class="separator">
-        <p style="font-size: 1cm;"><b>Featured Publications</b></p>
-        <a href="Publication.html"><p align="right">View all</p></a>
-    </div>
+            </article>
 
-    <div class="featured">
-        
-        <div class="item">
-            <img src="Publications\cover image\1-s2.0-S1387700324015971-ga1_lrg.jpg">
-            <div class="details">
-                <h3>A comprehensive analysis of structural, electronic, optical, mechanical, thermodynamic and thermoelectric properties of direct band gap Sr3BF3 (B = As, Sb) photovoltaic compounds: DFT-GGA and mBJ approach.</h3>
-                <p>Muneef Hasan, Adil Hossain, Heider A. Abdulhussein, Abdullah Al Shadi, Bijoy Sorker, Ahmed Adnan Al-Khafagi, Redi Kristian Pingak, Diana Dahliah, Mohammed S. Abu-Jafar, Asif Hosen.</p>
-                <p><i>Inorganic Chemistry Communications. January 2025</i></p>
-                <a href="Publications\Cite\S1387700324015971.bib"target="_blank"><button>BIB</button></a> 
-                <a href="https://doi.org/10.1016/j.inoche.2024.113607"target="_blank"><button>HTML</button></a>
-                <a href="Publications\Sr3BF3 (B = As, Sb) photovoltaic compounds DFT-GGA and mBJ approach.pdf"target="_blank"><button>PDF</button></a>
-            </div>
-        </div>
-        <div class="item">
-            <img src="Publications\cover image\GaN HEMT.png">
-            <div class="details">
-                <h3>Investigation of the impacts of different parameters of Buffer Carbon Trapping in AlGaN/GaN HEMTs</h3>
-                <p>Abdullah Al Shadi, Md. Nur Kutubul Alam, Bijoy Sorker.</p>
-                <p><i>2025 International Conference on Electrical, Computer and Communication Engineering (ECCE), 13-15 February 2025</i></p>
-                <a href="Publications\Cite\IEEE Xplore Citation BibTeX Download 2025.6.25.18.8.bib"target="_blank"><button>BIB</button></a> 
-                <a href="https://doi.org/10.1109/ECCE64574.2025.11013945"target="_blank"><button>HTML</button></a>
-                <a href="Publications\65.pdf"target="_blank"><button>PDF</button></a>
-            </div>
-        </div>
-        <div class="item">
-            <img src="Publications\cover image\A3NBr3 structure.jpg">
-            <div class="details">
-                <h3>First-Principles Investigation of the Structural, Electronic, Mechanical, and Optical Properties of A3NBr3 (A = Ca, Sr, and Ba)</h3>
-                <p>Bijoy Sorker, Akash Biswas, Abdullah Al Shadi, Sagar Mutsuddi.</p>
-                <p><i>2025 International Conference on Electrical, Computer and Communication Engineering (ECCE), 13-15 February 2025</i></p>
-                <a href="Publications\Cite\IEEE Xplore Citation BibTeX Download 2025.6.25.18.31.8.bib"target="_blank"><button>BIB</button></a> 
-                <a href="https://doi.org/10.1109/ECCE64574.2025.11014043"target="_blank"><button>HTML</button></a>
-                <a href="Publications\107.pdf"target="_blank"><button>PDF</button></a>
-            </div>
-        </div>
 
-    </div>
-   
+            <!-- Publication 3 -->
+            <article class="item">
 
+                <img
+                    src="Publications/cover image/A3NBr3 structure.jpg"
+                    alt="A3NBr3 crystal structure">
+
+                <div class="details">
+
+                    <h3>
+                        First-Principles Investigation of the Structural,
+                        Electronic, Mechanical, and Optical Properties of
+                        A3NBr3 (A = Ca, Sr, and Ba)
+                    </h3>
+
+                    <p>
+                        Bijoy Sorker, Akash Biswas, Abdullah Al Shadi,
+                        Sagar Mutsuddi.
+                    </p>
+
+                    <p>
+                        <i>
+                            2025 International Conference on Electrical,
+                            Computer and Communication Engineering (ECCE),
+                            13–15 February 2025
+                        </i>
+                    </p>
+
+                    <a href="Publications/Cite/IEEE Xplore Citation BibTeX Download 2025.6.25.18.31.8.bib"
+                        target="_blank" rel="noopener noreferrer">
+                        <button type="button">BIB</button>
+                    </a>
+
+                    <a href="https://doi.org/10.1109/ECCE64574.2025.11014043"
+                        target="_blank" rel="noopener noreferrer">
+                        <button type="button">HTML</button>
+                    </a>
+
+                    <a href="Publications/107.pdf"
+                        target="_blank" rel="noopener noreferrer">
+                        <button type="button">PDF</button>
+                    </a>
+
+                </div>
+
+            </article>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
     <footer>
+
         <div class="socials">
-            <a href="https://www.linkedin.com/in/abdullah-al-shadi/" target="_blank"><i class='bx bxl-linkedin-square' style="font-size:30px;"></i></a>
-            <a href="mailto: abdullahalshadi7@gmail.com" target="_blank"><i class='bx bxl-gmail' style="font-size:30px;"></i></a>
-            <a href="https://scholar.google.com/citations?hl=en&authuser=2&user=C0aBleYAAAAJ" target="_blank"><i class="fa-brands fa-google-scholar" style="font-size:25px;"></i></a>
-            <a href="https://www.researchgate.net/profile/Abdullah-Al-Shadi" target="_blank"><i class='fab fa-researchgate' style="font-size:25px;"></i></a>
-            <a href="https://x.com/shadi219258?t=VFPMnWbW0SmZW8JoevAGzg&s=35" target="_blank"><i class="fa-brands fa-x-twitter" style="font-size:25px;"></i></i></a>
-            <a href="https://www.facebook.com/abdullahal.shadi.1/" target="_blank"><i class='bx bxl-facebook-square' style="font-size:30px;"></i></a>
+
+            <a href="https://www.linkedin.com/in/abdullah-al-shadi/"
+                target="_blank" rel="noopener noreferrer"
+                aria-label="LinkedIn">
+                <i class="bx bxl-linkedin-square"
+                    style="font-size:30px;"></i>
+            </a>
+
+            <a href="mailto:abdullahalshadi7@gmail.com"
+                aria-label="Email">
+                <i class="bx bxl-gmail"
+                    style="font-size:30px;"></i>
+            </a>
+
+            <a href="https://scholar.google.com/citations?hl=en&authuser=2&user=C0aBleYAAAAJ"
+                target="_blank" rel="noopener noreferrer"
+                aria-label="Google Scholar">
+                <i class="fa-brands fa-google-scholar"
+                    style="font-size:25px;"></i>
+            </a>
+
+            <a href="https://www.researchgate.net/profile/Abdullah-Al-Shadi"
+                target="_blank" rel="noopener noreferrer"
+                aria-label="ResearchGate">
+                <i class="fab fa-researchgate"
+                    style="font-size:25px;"></i>
+            </a>
+
+            <a href="https://x.com/shadi219258?t=VFPMnWbW0SmZW8JoevAGzg&s=35"
+                target="_blank" rel="noopener noreferrer"
+                aria-label="X">
+                <i class="fa-brands fa-x-twitter"
+                    style="font-size:25px;"></i>
+            </a>
+
+            <a href="https://www.facebook.com/abdullahal.shadi.1/"
+                target="_blank" rel="noopener noreferrer"
+                aria-label="Facebook">
+                <i class="bx bxl-facebook-square"
+                    style="font-size:30px;"></i>
+            </a>
+
         </div>
-        <p style="font-size: 0.3cm;">Last updated: June 25, 2025.</p>
+
+        <p style="font-size: 0.3cm;">
+            Last updated: June 25, 2025.
+        </p>
+
     </footer>
 
-    <script>
-    window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
-  </script>
-  <script defer src="/_vercel/insights/script.js"></script>
 
-  <script>
-    window.si = window.si || function () { (window.siq = window.siq || []).push(arguments); };
-  </script>
-  <script defer src="/_vercel/speed-insights/script.js"></script>
+    <!-- Vercel Analytics -->
+    <script>
+        window.va = window.va || function () {
+            (window.vaq = window.vaq || []).push(arguments);
+        };
+    </script>
+    <script defer src="/_vercel/insights/script.js"></script>
+
+    <!-- Vercel Speed Insights -->
+    <script>
+        window.si = window.si || function () {
+            (window.siq = window.siq || []).push(arguments);
+        };
+    </script>
+    <script defer src="/_vercel/speed-insights/script.js"></script>
 
 </body>
-
 </html>
